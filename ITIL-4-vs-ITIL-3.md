@@ -1,6 +1,36 @@
 ITIL 4 - the most current edition of ITIL® [1] - was officially released in February 2019. As AXELOS state, "ITIL V4 expands on previous versions by providing a practical and flexible basis to support organizations on their journey to the new world of digital transformation".
 
-ITIL V4 is thus an evolution of the familiar ITIL framework rather than a revolution, and still uses many fundamental elements from the previous version ITIL V3, as first published in 2007 and updated in 2011 ("ITIL 2011"). In particular, many of the new ITIL V4 practices correspond to processes known from ITIL V3.
+ITIL V4 is thus an evolution of the familiar ITIL framework rather than a revolution, and still uses many fundamental elements from the previous version ITIL V3, as first published in 2007 and updated in 2011 ("ITIL 2011"). In particular, many of the new ITIL V4 practices correspond to processes known from ITIL V3. 
+
+ITIL 4 is not about introducing new fundamental ideas of service management and should be seen as an expansion of the time-tested ITIL framework, not a replacement. Essentially, ITIL 4 and ITIL V3 provide guidance based on the same underlying principles, but ITIL 4 takes a new approach to presenting this guidance.
+
+ITIL V3 contains detailed descriptions of 26 ITIL processes, arranged along the service lifecycle:
+1. Service Strategy
+1. Service Design
+1. Service Transition
+1. Service Operation
+1. Continual Service Improvement
+The service lifecycle has been dropped in ITIL 4 and the processes replaced with practices. But many of the ITIL 4 practices clearly correspond to the previous ITIL V3 processes.
+
+Other than that, ITIL 4 introduces additional guidance, to ensure practitioners better understand the core principles and concepts such as "value" and "outcomes".ITIL 4 also provides advice for integrating ITIL with other frameworks and methodologies like DevOps, Lean and Agile. It consists of two key components:
+* The four dimensions model
+* The service value system (SVS).
+ 
+**Four dimensions model**
+ITIL 4 defines four dimensions that should be considered to ensure a holistic approach to service management:
+1. Organizations and people
+1. Information and technology
+1. Partners and suppliers
+1. Value streams and processes.
+These dimensions are applicable to the service value system in general and to specific services.
+ 
+**Service value system**
+The service value System (SVS) represents "how all the components and activities of an organization work together to facilitate value creation". The ITIL 4 SVS includes several elements:
+1. Guiding principles
+1. Governance
+1. Service value chain
+1. Continual improvement
+1. Practices.
 
 * ITIL 4 defines four dimensions that should be considered to ensure a holistic approach to service management:
 1. Organizations and people,
@@ -34,6 +64,15 @@ These dimensions are applicable to the service value system in general and to sp
  ITIL 4 is not prescriptive about processes, and gives service providers more freedom to design tailor-made processes that work for the organization.
 
 **ITIL 4 practices vs. ITIL V3 processes**
+
+While ITIL V3 defined a set of processes organized around the service lifecycle, ITIL 4 describes principles, concepts and practices. This includes key activities and essential inputs and outputs for each practice, but not detailed process specifications. This departure from the previous process-oriented approach is a fundamental change in ITIL 4 that enables service providers to adopt more flexible operating models.
+
+ITIL 4 includes 34 management practices as "sets of organizational resources designed for performing work or accomplishing an objective". For each practice, ITIL 4 provides various types of guidance, such as key terms and concepts, success factors, key activities, information objects, etc.
+
+The 34 ITIL 4 practices are grouped into three categories:
+1. General management practices
+1. Service management practices
+1. Technical management practices
 
 ![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-1.JPG)
 ![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-2.JPG)
