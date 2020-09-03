@@ -31,7 +31,7 @@ An SLA is a service level agreement, a contract between an external or internal 
 * Vendor service level agreement: An agreement between you and the vendor.
 
 **PDSA Cycle**
-The PDSA stands for Plan-Do-Check-Act, and is a systematic series of steps for gaining valuable learning and knowledge for the continual improvement of a product or process. It is also known as the Deming Wheel, or Deming Cycle. The phase breakdown consists of:
+The PDSA cycle is a 4-step management method used for control and continuous improvement of a product/process in a business. It is also known as the Deming cycle/ circle/wheel. The PDSA stands for Plan-Do-Check-Act, and is a systematic series of steps for gaining valuable learning and knowledge for the continual improvement of a product or process. The phase breakdown consists of:
 * Plan: Identify and analyze the problem
 * Do: Develop and test a solution to the problem
 * Check: Measure how effective the developed solution handles the problem, analyze possible ways the solution could be improved
@@ -84,3 +84,46 @@ Recovery options are classified as:
 * Fast recovery: This is a recovery taking place within 24 hours (hot standby).
 * Intermediate recovery: The service uses a portable or fixed facility, mirroring load balancing (warm standby). Recovery time is usually within three days.
 * Gradual recovery: Recovery is set in a matter of days, possibly even weeks, but always more than 24 hours (cold standby).
+
+
+Problem Management
+Identify and troubleshoot potentially recurring incidents
+Determine the root cause
+Take steps to prevent the incident from reoccurring
+
+Known Error
+A Known Error is a problem that has a recorded root cause and a workaround. A Known Error record contains the following:
+* Status
+* Error description
+* Root cause
+* Workaround
+Known Error closes depending on the following conditions:
+* When all the Request for Change (RFC) records are closed.
+* The Known Error Details section must have information about a Root Cause, Solution, and Workaround before you can close the known error record.
+* When a record is in the Error Closure phase.
+
+Configuration Management in ITIL
+The primary purpose of Configuration Management is to collect, store, manage, update, and verify data on IT assets and configurations in the enterprise.
+
+difference between proactive and reactive problem management
+The major difference between reactive and proactive problem management is reactive problem management identifies and eliminates the root cause of known incidents, whereas proactive problem management prevents incidents by finding potential problems and errors in the IT infrastructure.
+
+difference between an Incident and a Problem
+Incident-- an incident is an event that leads to unplanned interruption to an IT service.
+The problem-- a problem is an underlying cause of one or more incidents.
+
+ITIL Change Management
+The primary objective of change management is to minimize the risk and disruption in business operations by establishing standardized procedures in managing change requests in an agile and effective manner.
+
+Post Implementation Review (PIR)
+Post Implementation Review (PIR) is an evaluation and analysis of the complete working solution. It will be performed after the change request is implemented to determine whether the change and its implementation request were successful.
+
+Capacity Management
+The main objective of Capacity Management is to ensure the IT services and resources are right-sized to meet the service level targets for current and future business requirements in a cost-effective and timely manner.
+Capacity Management comprises 3 sub-processes:
+* Business Capacity Management
+* Service Capacity Management
+* Component Capacity Management
+
+Operational-level agreement (OLA)
+Operational-level agreement (OLA) is a contract that describes how the various IT groups within a company design their processes and services to support service-level agreement (SLA).
