@@ -1,4 +1,4 @@
-ITIL is short for Information Technology Infrastructure Library. It is a set of core volumes that detail a framework of best practices for IT service management, with the emphasis on aligning IT services with the needs of any given business.  It’s a systematic approach to high-quality IT service delivery, providing a common language that includes clear, specific terms. It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
+ITIL is short for Information Technology Infrastructure Library. It is a collection of comprehensive practices for IT Service Management (ITSM), which focuses on IT services alignment with the requirements of business needs. It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
 
 **Difference Between ITIL® V3 and ITIL® 4**
 
