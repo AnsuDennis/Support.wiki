@@ -55,6 +55,39 @@ Service Consumption
 * Requesting of service actions to fulfill
 * Receipt of or acquiring of goods
 
+Costs
+Costs refer to the amount of money spent on a specific activity or resource.
+1. There are costs removed from the consumer by the service.
+* Example: Uber/Lyft
+o No need for a car
+o No need to pay insurance, maintenance, gas
+1. There are costs imposed on the consumer by the service, including charges
+by the service provider.
+* Example: Uber/Lyft
+o Need for a modern smartphone that’s capable of running app
+o Need for a data plan to access the service
+1. Costs expressed in non-financial terms can be translated into financial costs
+* Examples:
+o Number of man-hours (or person-hours)
+o Number of FTEs(full-time equivalent (FTE) is an employee's scheduled hours divided by the employer's hours for a full-time workweek)
+
+Risks
+Risks refer to possible events that could cause harm or loss, or make it more difficult
+to achieve objectives.
+1. There are risks removed or reduced for the consumer by the service.
+* Example: Uber/Lyft
+o No risk of not finding parking for own car
+1. There are risks potentially imposed on the consumer by the service.
+* Example: Uber/Lyft
+o Risk of failing smartphone, smartphone battery, or app itself
+
+The consumer contributes to the reduction of risk through:
+1. Actively participating in the definition of the requirements of the service and the clarification of its required outcomes
+1. Clearly communicating the critical success factors and constraints that apply to the service
+1. Ensuring the provider has access to the necessary resources of the consumer throughout the service relationship
+* Example: Uber/Lyft
+1. Service provider should be able to get customer’s location data in order to know where to dispatch a car
+
 **Difference Between ITIL® V3 and ITIL® 4**
 
 ITIL 4 maintains many of the core elements available in previous versions. The latest changes from ITIL V3 to ITIL 4 help to optimize IT service management in a world that is moving from a CapEx model to OpEx one.  It gives businesses the ability to be more flexible, enabling them to adapt to rapidly changing technology while aligning with—and even driving—business requirements and goals. More specifically, it works with Agile, DevOps and AI.
