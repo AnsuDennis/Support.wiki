@@ -1,3 +1,5 @@
-Information Technology Infrastructure Library(ITIL) is a collection of comprehensive practices for IT Service Management (ITSM), which focuses on IT services alignment with the requirements of business needs.
+ITIL is short for Information Technology Infrastructure Library. It is a set of core volumes that detail a framework of best practices for IT service management, with the emphasis on aligning IT services with the needs of any given business.  It’s a systematic approach to high-quality IT service delivery, providing a common language that includes clear, specific terms. It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
 
-It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
+**Difference Between ITIL® V3 and ITIL® 4**
+
+ITIL 4 maintains many of the core elements available in previous versions. The latest changes from ITIL V3 to ITIL 4 help to optimize IT service management in a world that is moving from a CapEx model to OpEx one.  It gives businesses the ability to be more flexible, enabling them to adapt to rapidly changing technology while aligning with—and even driving—business requirements and goals. More specifically, it works with Agile, DevOps and AI.
