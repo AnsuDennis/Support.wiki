@@ -1,5 +1,60 @@
 ITIL is short for Information Technology Infrastructure Library. It is a collection of comprehensive practices for IT Service Management (ITSM), which focuses on IT services alignment with the requirements of business needs. It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
 
+Service management
+Service management is defined as a set of specialized organizational
+capabilities for enabling value to customers in the form of services. Organizations who deliver services are referred to as service providers.Those to whom services are delivered are referred to as service consumers. Value is the perceived benefits, usefulness and importance of something. 
+
+Service 
+A service is a means of enabling value co-creation by facilitating outcomes that
+customers want to achieve, without the customer having to manage specific costs
+and risks. The services an organization provides are based on one or more of its
+products.
+
+Products 
+A product is a configuration of resources, created by the organization, that will be
+potentially valuable for their customers.
+* Products are typically complex and not fully visible to the consumer. The portion of a product that the consumer actually sees does not always represent all of the components that comprise the product and support its delivery.
+* Organizations define which product components their consumer see, and tailor them to suit their target consumer groups.
+
+Service offering
+A service offering is a description of one or more services, designed to address the
+needs of a target consumer group. A service offering may include goods, access to
+resources, and service actions.
+1. Goods
+* Ownership is transferred to the consumer
+* Consumer takes responsibility for future use
+1. Access to Resources
+* Ownership is not transferred to the consumer
+* Access is granted/licensed under agreed terms or conditions
+1. Service Actions
+* Performed by the provider to address a consumer need
+* Performed according to agreement with the consumer
+
+Stakeholders in value
+* Customer - A person who defines requirements for services and takes responsibility for outcomes from service consumption
+* User - A person who uses services
+* Sponsor - A person who authorizes the budget for service consumption
+* Shareholders
+* Employees
+* Community
+
+Service Relationships
+* Service provisioning consists of activities performed by a service provider to provide services.
+* Service consumption consists of activities performed by a service consumer to consume services/
+* Service relationship management consists of joint activities performed by a service provider and a service consumer to ensure continual value co-creation based on agreed and available service offerings.
+
+Service Provisioning
+* Management of provider resources configured to deliver the service
+* Provision of access to resources for users
+* Fulfillment of the agreed service actions
+* Service performance management and continual improvement
+
+Service Consumption
+* Management of the consumer resources needed to consume the service
+* Utilization of the provider’s resources
+* Requesting of service actions to fulfill
+* Receipt of or acquiring of goods
+
 **Difference Between ITIL® V3 and ITIL® 4**
 
 ITIL 4 maintains many of the core elements available in previous versions. The latest changes from ITIL V3 to ITIL 4 help to optimize IT service management in a world that is moving from a CapEx model to OpEx one.  It gives businesses the ability to be more flexible, enabling them to adapt to rapidly changing technology while aligning with—and even driving—business requirements and goals. More specifically, it works with Agile, DevOps and AI.
@@ -39,9 +94,9 @@ The PDSA cycle is a 4-step management method used for control and continuous imp
 
 **Three ITIL Models Adopted by an Organization**
 The models are:
-* Microsoft MOF (Microsoft Operations Framework)
-* Hewlett-Packard (HP ITSM Reference Model)
-* IBM ( IT Process Model )
+* Microsoft MOF (Microsoft Operations Framework) - It is a structured approach that supports customers how to plan, develop, and operate services in a cost-effective and efficient manner.
+* Hewlett-Packard (HP ITSM Reference Model) - This model is used to present and describe various IT Management processes, business linkages, and inter-process relationships that IT requires to develop, deploy, and support of services in the e-world.
+* IBM (IT Process Model) - This model is used to define common business services and processes across the enterprise. This software is a set of best practices to support core system renewal and integration projects.
 
 Difference Between a Process and a Project
 A project has a finite lifespan (hopefully!). A process is continuous and has no deadline.
@@ -92,7 +147,7 @@ Determine the root cause
 Take steps to prevent the incident from reoccurring
 
 Known Error
-A Known Error is a problem that has a recorded root cause and a workaround. A Known Error record contains the following:
+A Known Error is a problem that has a recorded root cause and a workaround. known error is recognized when the cause of the problem is known. A Known Error record contains the following:
 * Status
 * Error description
 * Root cause
@@ -101,9 +156,17 @@ Known Error closes depending on the following conditions:
 * When all the Request for Change (RFC) records are closed.
 * The Known Error Details section must have information about a Root Cause, Solution, and Workaround before you can close the known error record.
 * When a record is in the Error Closure phase.
+Problem Manager is responsible to maintain and protect Known Error Database and initiates the formal closure of all Problem records.
 
 Configuration Management in ITIL
 The primary purpose of Configuration Management is to collect, store, manage, update, and verify data on IT assets and configurations in the enterprise.
+A configuration baseline is a kind of a baseline that is particular to configuration management. It is used for a configuration, which has been formally agreed and managed by the change management process.
+
+RACI model
+* Responsible – Person responsible to complete the assigned job.
+* Accountable – Person accountable for the assigned task.
+* Consulted – Defines who are consulted, persons or group.
+* Informed – People who are informed on the progress and ongoing task.
 
 difference between proactive and reactive problem management
 The major difference between reactive and proactive problem management is reactive problem management identifies and eliminates the root cause of known incidents, whereas proactive problem management prevents incidents by finding potential problems and errors in the IT infrastructure.
@@ -127,3 +190,39 @@ Capacity Management comprises 3 sub-processes:
 
 Operational-level agreement (OLA)
 Operational-level agreement (OLA) is a contract that describes how the various IT groups within a company design their processes and services to support service-level agreement (SLA).
+
+Availability
+Availability % = (Available service time - downtime)/Available service time
+
+difference between customers and end-users
+An end user or end customer is the direct recipient of product or service.
+A customer is the entity who may or may not have the ability to choose from different products or suppliers.
+
+Balanced Scorecard
+The objective of Balanced Scorecard is to translate an organization’s mission and vision into actual actions. It is a strategic planning and management system used to find and improve various internal functions of an organization and their resulting outcomes.
+
+information security policy
+The importance of Information security policy is protecting the information and data of the organization from security risks.
+
+difference between service request and incident
+Service Requests are formal requests from a user for some type of service or information.
+The incident is something that an unplanned interruption or reduction to an IT service.
+
+Service portfolio, Service catalog, and service pipeline
+* The service portfolio is a complete listing of all the services provided by a service provider across the market and customers.
+* Service Catalogue is the subset of Service portfolio. Services ready to be offered to customers are listed in the service catalog.
+* Service Pipeline refers to services under development.
+
+difference between Emergency Changes and Expedite / Urgent Changes
+Emergency changes are defined as highest priority changes defined in an organization that needs to be implemented quickly.
+Expedited change is defined as a change that meets a critical business or legal requirement but is not related to restoring service.
+
+Change Advisory Board (CAB)
+Change Advisory Board (CAB) consists of an authoritative and representative group of people who assist the change management process with the authorization, assessment, prioritization, and scheduling of requested changes.
+
+Freeze period in ITIL
+It is a time period in the development process after which the rules for creating changes to the source code become more severe.
+
+two Service Management processes that use a risk analysis and management methodology
+Availability Management and IT Service Continuity Management
+
