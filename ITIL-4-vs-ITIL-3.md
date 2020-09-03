@@ -39,3 +39,5 @@ These dimensions are applicable to the service value system in general and to sp
 ![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-2.JPG)
 ![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-3.JPG)
 ![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-4.JPG)
+![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-5.JPG)
+![](https://github.com/AnsuDennis/Support/blob/master/images/itil4vsitil3-6.JPG)
