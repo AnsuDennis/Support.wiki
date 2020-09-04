@@ -86,7 +86,18 @@ The consumer contributes to the reduction of risk through:
 1. Clearly communicating the critical success factors and constraints that apply to the service
 1. Ensuring the provider has access to the necessary resources of the consumer throughout the service relationship
 * Example: Uber/Lyft
-1. Service provider should be able to get customer’s location data in order to know where to dispatch a car
+Service provider should be able to get customer’s location data in order to know where to dispatch a car
+
+Utility and Warranty
+Utility is the functionality offered by a product or service to meet a particular need.
+* What the service does
+* Can be used to determine whether a service is ‘fit for purpose’
+* Requires that a service support the performance of the consumer or remove constraints from the consumer
+Warranty is the assurance that a product or service will meet agreed requirements.
+* How the service performs
+* Can be used to determine whether a service is ‘fit for use’
+* Typically addresses areas such as availability, capacity, security levels and continuity
+* Requires that a service has defined and agreed conditions that are met
 
 **Difference Between ITIL® V3 and ITIL® 4**
 
@@ -99,6 +110,165 @@ The processes are:
 * Service Transition
 * Service Operation
 * Continual Service Improvement
+
+Four Dimensions of Service Management
+![](https://github.com/AnsuDennis/Support/blob/master/images/4Diamension.JPG)
+Dimension 1: Organizations & People
+* o Formal organizational structures
+* o Culture
+* o Required staffing and competencies
+* o Roles and responsibilities
+![](https://github.com/AnsuDennis/Support/blob/master/images/Org&Ppl.JPG)
+![](https://github.com/AnsuDennis/Support/blob/master/images/Ppl.JPG)
+Dimension 2: Information & Technology
+* o Information and knowledge
+* o Technologies
+* o Relationships between the components
+![](https://github.com/AnsuDennis/Support/blob/master/images/tech.JPG)
+* For many services, information management is the primary means of enabling
+customer value.
+![](https://github.com/AnsuDennis/Support/blob/master/images/info.JPG)
+* The challenges of information management, such as those presented by security and
+regulatory compliance requirements, as also a focus of this dimension.
+![](https://github.com/AnsuDennis/Support/blob/master/images/consider.JPG)
+* Organizational culture and the nature of the organization’s business will also have an
+impact on which technologies it chooses to use.
+Dimension 3: Partners & Suppliers
+* o Service provider/service consumer relationships
+* o Organization’s partner and supplier strategy
+* o Factors that influence supplier strategies
+* o Service integration and management
+* o Service partnerships
+* * ▪ Share common goals and risks
+* * ▪ Collaborate to achieve desired outcomes
+* o Goods and service supply
+* * ▪ Formal contracts
+* * ▪ Clear separation of responsibilities
+* o Every organization and every service depend on some extent on services provided by other organizations.
+* o Service integration and management
+* * ▪ Involves the use of a specially established integrator to ensure that service relationships are properly coordinated
+* * ▪ May be kept within the organization or can be delegated to a trusted partner
+* o An organization’s strategy when it comes to using partners and suppliers should be
+based on its goal, culture and business environment.
+Dimension 4: Value Streams & Processes
+* o Value streams and processes define the activities, workflows, controls and
+procedures needed to achieve agreed objectives.
+* * ▪ Activities the organization undertakes
+* * ▪ How activities are organized
+* * ▪ How value creation is ensured for all stakeholders efficiently and effectively
+* o A value stream is a series of steps an organization undertakes to create and deliver
+products and services to service consumers. It combines the organization’s value
+chain activities.
+![](https://github.com/AnsuDennis/Support/blob/master/images/valueSteps.JPG)
+* Value stream optimization may include process automation or adoption of emerging
+technologies and ways of work to gain efficiencies or enhance user experience
+* o A process is a set of interrelated or interacting activities that transforms inputs into
+outputs. Processes are designed to accomplish a specific objective.
+![](https://github.com/AnsuDennis/Support/blob/master/images/process.JPG)
+* A well-defined process can improve productivity within and across organizations.
+* o Value streams and processes for products and services:
+* * ▪ What is the generic delivery model for the service, and how does the service
+* * ▪ What are the value streams involved in delivering the agreed outputs of the service?
+* * ▪ Who, or what, performs the required service actions?
+
+External Factors Influencing the Dimensions
+The PESTLE model describes factors that constrain or influence how a service
+provider operates. Political, Economic, Social, Technological, Legal, Environmental
+
+Service Value System
+The ITIL service value system (SVS) describes how all the components and activities
+of the organization work together as a system to enable value creation.These components and activities, together with the organization’s resources,
+can be configured and reconfigured in multiple combinations in a flexible
+way as circumstances change, but this requires the integration and
+coordination of activities, practices, teams, authorities and responsibilities to
+be truly effective.The purpose of the SVS is to ensure that the organization continually co-creates
+value with all stakeholders through the use and management of products and
+services. The ITIL SVS has been specifically architected to enable flexibility and discourage
+siloed working.
+![](https://github.com/AnsuDennis/Support/blob/master/images/SVC.JPG)
+* Inputs of the SVS
+* * Opportunities represent options or possibilities to add vale for stakeholders or otherwise improve the organization.
+* * Demand is the need or desire for products and services among internal and external consumers.
+* Outcome of the SVS
+* * The outcome of the SVS is value. The SVS can enable the creation of many different
+types of value for a wide group of stakeholders.
+* Components of the SVS
+* * The guiding principles are recommendations that can guide an organization in all
+circumstances, regardless of changes in its goals, strategies, type of work, or
+management structure. The guiding principles can be used to guide organizations in their work as
+they adopt a service management approach and adapt ITIL guidance to their
+own specific needs and circumstances.They allow organizations to integrate the use of multiple methods into an
+overall approach to service management. They are universally applicable to
+nearly any initiative.
+* * Governance is the means by which an organization is directed and controlled.
+* * The service value chain is a set of interconnected activities that an organization
+performs in order to deliver a valuable product or service to its consumers and to
+facilitate value realization.
+* * The ITIL practices are sets of organizational resources designed for performing
+work or accomplishing an objective.
+▪ Resources are people, processes, documentation, information assets,
+technologies, supplier contracts, etc.
+* * Continual improvement is a recurring organizational activity performed at all levels
+to ensure that organization’s performance continually meets stakeholders’
+expectations.
+
+Seven Guiding Principles
+* o Focus on value - Everything the organization does should link back, directly or indirectly, to value for
+itself, its customers and other stakeholders.
+* * ▪ Know how consumers use each service.
+* * ▪ Encourage a focus on value among all staff.
+* * ▪ Focus on value during operational activity as well during improvement initiatives.
+* * ▪ Include a focus on value in every step of any improvement initiative.
+* o Start where you are - When engaged in any improvement initiative, do NOT start over without first
+considering what is already available to be leveraged.
+* * ▪ Look at what exists as objectively as possible.
+* * ▪ Determine if successful practices or services can be replicated or expanded.
+* * ▪ Apply your risk management skills in the decision-making process.
+* * ▪ Recognize that sometimes nothing from the current state can be reused.
+* o Progress iteratively with feedback - Working in a time-boxed, iterative manner with feedback loops embedded into the
+process allows for greater flexibility, faster responses to customer and business
+needs, the ability to discover and respond to failure earlier, and an overall
+improvement in quality. A feedback loop is a situation where part of the output of an activity is used for new
+input. Feedback loops between participants helps them understand where work
+comes from, outputs go and how their actions affect the outcomes.
+* * ▪ Comprehend the whole but do something.
+* * ▪ The ecosystem is constantly changing, so feedback is essential.
+* * ▪ Fast does not mean incomplete.
+* o Collaborate and promote visibility - When initiatives involve the right people in the correct roles, efforts benefit from
+better buy-in, more relevance and increased likelihood of long-term success. People and perspectives for successful collaboration can be found in all stakeholder
+groups
+* * ▪ Collaboration does not mean consensus.
+* * ▪ Communicate in a way the audience can hear.
+* * ▪ Decisions can only be made on visible data.
+* o Think and work holistically - A holistic approach to service management requires an understanding of how all the
+parts of an organization work together in an integrated way.
+* * ▪ Recognize the complexity of the systems.
+* * ▪ Collaboration is key to thinking and working holistically.
+* * ▪ Where possible, look for patterns of interactions between system elements.
+* * ▪ To make something simple, you have to understand its complexity, and then proceed to some simple representation
+* * ▪ Automation can facilitate working holistically.
+* o Keep it simple and practical - Outcome-based thinking should be used to produce practical solutions which deliver
+valuable outcomes while using the minimum number of steps needed.
+* * ▪ Ensure value.
+* * ▪ Simplicity is the ultimate sophistication.
+* * ▪ Do fewer things but do them better.
+* * ▪ Respect the time of the people involved.
+* * ▪ Easier to understand, more likely to adopt.
+* * ▪ Simplicity is the best route to achieving quick wins.
+* o Optimize and automate - Optimization means to make something as effective and useful as makes sense.
+Before an activity can be effectively automated, it should be optimized to whatever
+degree is possible and reasonable. Automation is the use of technology to perform a step or series of steps correctly
+and consistently with limited or no human intervention. Automating frequent and
+repetitive tasks helps organizations scale up and allows human resources to be used
+for more complex decision-making. The simplest form of automation involves standardizing and streamlining
+manual tasks to allow decisions to be made ‘automatically’.
+Simplify and/or optimize before automating.
+* * ▪ Define your metrics.
+* * ▪ Use the other guiding principles when applying this one.
+* * * ● Progress iteratively with feedback
+* * * ● Keep it simple and practical
+* * * ● Focus on value
+* * * ● Start where you are
 
 **Difference Between a Change Request and a Service Request**
 A change request is a formal proposal to alter a particular product or system, while a service request is formally submitted by a user, and is a request for IT service access, the changing of a standard, or information or advice. Service requests include things like access to the cloud or requiring a new laptop or printer. As a rule, service requests deal with things that have already been approved of by company policy and don’t require any extra permission.
