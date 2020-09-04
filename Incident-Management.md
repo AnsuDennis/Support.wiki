@@ -1,7 +1,16 @@
 ITIL is short for Information Technology Infrastructure Library. It is a collection of comprehensive practices for IT Service Management (ITSM), which focuses on IT services alignment with the requirements of business needs. It helps businesses to achieve their mission with the best way to plan, manage, and deliver.
 
 **Service management**
-Service management is defined as a set of specialized organizational capabilities for enabling value to customers in the form of services. Organizations who deliver services are referred to as service providers. Those to whom services are delivered are referred to as service consumers. Value is the perceived benefits, usefulness and importance of something. 
+Service management is defined as a set of specialized organizational capabilities for enabling value to customers in the form of services. Developing the specialized organizational capabilities mentioned requires an understanding of:
+* the nature of value
+* the nature and scope of the stakeholders involved
+* how value creation is enabled through services
+Organizations who deliver services are referred to as service providers. Those to whom services are delivered are referred to as service consumers. Value is the perceived benefits, usefulness and importance of something. 
+
+**Service Consumer Roles**
+*  Customer - A person who defines requirements for services and takes responsibility for outcomes from service consumption
+*  User - A person who uses services
+*  Sponsor -  A person who authorizes the budget for service consumption
 
 **Service **
 A service is a means of enabling value co-creation by facilitating outcomes that customers want to achieve, without the customer having to manage specific costs and risks. The services an organization provides are based on one or more of its products.
@@ -24,29 +33,17 @@ A service offering is a description of one or more services, designed to address
 * Performed according to agreement with the consumer
 
 **Stakeholders in value**
-* Customer - A person who defines requirements for services and takes responsibility for outcomes from service consumption
-* User - A person who uses services
-* Sponsor - A person who authorizes the budget for service consumption
+* Customer 
+* User 
+* Sponsor 
 * Shareholders
 * Employees
 * Community
 
 **Service Relationships**
 * Service provisioning consists of activities performed by a service provider to provide services.
-* Service consumption consists of activities performed by a service consumer to consume services/
+* Service consumption consists of activities performed by a service consumer to consume services.
 * Service relationship management consists of joint activities performed by a service provider and a service consumer to ensure continual value co-creation based on agreed and available service offerings.
-
-**Service Provisioning**
-* Management of provider resources configured to deliver the service
-* Provision of access to resources for users
-* Fulfillment of the agreed service actions
-* Service performance management and continual improvement
-
-**Service Consumption**
-* Management of the consumer resources needed to consume the service
-* Utilization of the provider’s resources
-* Requesting of service actions to fulfill
-* Receipt of or acquiring of goods
 
 **Costs**
 Costs refer to the amount of money spent on a specific activity or resource.
