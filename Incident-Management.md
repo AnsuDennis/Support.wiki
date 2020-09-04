@@ -270,6 +270,42 @@ Simplify and/or optimize before automating.
 * * * ● Focus on value
 * * * ● Start where you are
 
+Service Value Chain?
+The central element of the SVS is the service value chain, an operating model which
+outlines the key activities required to respond to demand and facilitate value creation
+through the creation and management of products and services
+![](https://github.com/AnsuDennis/Support/blob/master/images/SVCChain.JPG)
+Service value chain activities represent the steps an organization takes in the creation
+of value. Each activity contributes to the value chain by transforming specific inputs
+into outputs.
+* The purpose of the plan value chain activity is to ensure a shared understanding of
+the vision, current status and improvement direction for all four dimensions and all
+products and services across the organization.
+* The purpose of the improve value chain activity is to ensure continual improvement
+of products, services and practices across all value chain activities and the four
+dimensions of service management.
+* The purpose of the engage value chain activity is to provide a good understanding of
+stakeholder needs, continual engagement with all stakeholders, transparency and
+good relationships with all stakeholders.
+* The purpose of the design and transition value chain activity is to ensure that
+products and services continually meet stakeholder expectations for quality, costs
+and time to market.
+* The purpose of the obtain/build value chain activity is to ensure that service
+components are available when and where they are needed, and meet agreed
+specifications.
+* The purpose of the deliver and support value chain activity is to ensure that services
+are delivered and supported according to agreed specifications and stakeholders’
+expectations.
+
+Value Streams and the Service Value Chain
+In order to carry out a certain task, or respond to a particular situation, organizations
+create service value streams. Service value streams are specific combinations of
+activities and practices, and each one is designed for a particular scenario.
+![](https://github.com/AnsuDennis/Support/blob/master/images/ServiceValueStreams.JPG)
+As each value stream is made up of a different combination of value chain activities
+and practices, inputs and outputs must be understood as specific to particular value
+streams.
+
 **Difference Between a Change Request and a Service Request**
 A change request is a formal proposal to alter a particular product or system, while a service request is formally submitted by a user, and is a request for IT service access, the changing of a standard, or information or advice. Service requests include things like access to the cloud or requiring a new laptop or printer. As a rule, service requests deal with things that have already been approved of by company policy and don’t require any extra permission.
 
